@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T00:40:42.554Z",
+  "updatedAt": "2026-12-03T00:40:54.735Z",
   "vehicles": [
     {
       "id": "2012-kia-rondo-bxarf",
@@ -1008,7 +1008,7 @@
         "images/vehicles/2017-subaru-forester-774gh/msem4x38-116.jpg",
         "images/vehicles/2017-subaru-forester-774gh/msem4xst-117.jpg"
       ],
-      "status": "available",
+      "status": "sold",
       "opc": {
         "classOverride": "",
         "priorUse": "personal",
@@ -1020,8 +1020,9 @@
         "remarks": ""
       },
       "createdAt": "2026-08-04T12:05:47.668Z",
-      "updatedAt": "2026-08-15T18:22:48.543Z",
+      "updatedAt": "2026-12-03T00:40:54.482Z",
       "publishedAt": "2026-08-13T22:40:07.320Z",
+      "soldAt": "2026-12-03T00:40:54.482Z",
       "posts": [
         {
           "target": "facebook",
