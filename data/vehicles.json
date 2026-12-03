@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T00:41:04.304Z",
+  "updatedAt": "2026-12-03T00:41:14.920Z",
   "vehicles": [
     {
       "id": "2012-kia-rondo-bxarf",
@@ -1114,103 +1114,6 @@
           "url": "",
           "at": "2026-08-13T23:09:55.360Z",
           "manual": true
-        }
-      ]
-    },
-    {
-      "id": "2017-subaru-outback-jcq9w",
-      "year": 2017,
-      "make": "Subaru",
-      "model": "Outback",
-      "trim": "2.5i Touring",
-      "body": "SUV",
-      "price": 9999,
-      "km": 191000,
-      "transmission": "CVT",
-      "fuel": "Gasoline",
-      "drivetrain": "AWD",
-      "extColor": "White",
-      "extHex": "#eceae6",
-      "intColor": "Black",
-      "engine": "2.5L I4",
-      "econCity": "",
-      "econHwy": "",
-      "doors": 4,
-      "seats": 5,
-      "vin": "4S4BSCDC0H3438905",
-      "stock": "SX-1004",
-      "tag": "",
-      "features": [
-        "Backup Camera",
-        "Air Conditioning",
-        "Dual-Zone Climate Control",
-        "Heated Seats",
-        "Sunroof",
-        "Bluetooth",
-        "Cruise Control",
-        "Power Liftgate",
-        "Alloy Wheels"
-      ],
-      "desc": "Financement disponible 2017, Outback Touring, 2.5 l\n\nNouveau pneus, nouveau freins, roulent très bien, caméra de recul, Bluetooth, air climatisé , toit et groupe électrique \n\nOUVERT 7 JOURS. RENDEZ-VOUS FORTEMENT RECOMMANDÉS. APPELEZ AVANT DE VOUS DÉPLACER AU 514 824 9117\n\nAUTOMOBILE SX 2044 AVENUE CHARTIER DORVAL H9P 1H2",
-      "descFr": "",
-      "descMode": "auto",
-      "descNote": "",
-      "descNoteFr": "",
-      "draftNotes": {
-        "ownership": ""
-      },
-      "images": [
-        "images/vehicles/2017-subaru-outback-jcq9w/mselo3f8-16.jpg",
-        "images/vehicles/2017-subaru-outback-jcq9w/mselo4bq-17.jpg",
-        "images/vehicles/2017-subaru-outback-jcq9w/mselo51b-18.jpg",
-        "images/vehicles/2017-subaru-outback-jcq9w/mselo5to-19.jpg",
-        "images/vehicles/2017-subaru-outback-jcq9w/mselo6gi-20.jpg",
-        "images/vehicles/2017-subaru-outback-jcq9w/mselo72p-21.jpg",
-        "images/vehicles/2017-subaru-outback-jcq9w/mselo7sr-22.jpg",
-        "images/vehicles/2017-subaru-outback-jcq9w/mselo8fj-23.jpg",
-        "images/vehicles/2017-subaru-outback-jcq9w/mselo94k-24.jpg",
-        "images/vehicles/2017-subaru-outback-jcq9w/mselo9ut-25.jpg",
-        "images/vehicles/2017-subaru-outback-jcq9w/mseloahn-26.jpg",
-        "images/vehicles/2017-subaru-outback-jcq9w/mselob6r-27.jpg",
-        "images/vehicles/2017-subaru-outback-jcq9w/mselobqz-28.jpg",
-        "images/vehicles/2017-subaru-outback-jcq9w/mselocgl-29.jpg",
-        "images/vehicles/2017-subaru-outback-jcq9w/mselod62-30.jpg"
-      ],
-      "status": "sold",
-      "opc": {
-        "classOverride": "",
-        "priorUse": "personal",
-        "priorOwner": "",
-        "extended": "",
-        "powertrain": "",
-        "manufacturer": "",
-        "repairs": "",
-        "remarks": ""
-      },
-      "createdAt": "2026-08-04T11:51:51.272Z",
-      "updatedAt": "2026-11-17T23:41:30.917Z",
-      "publishedAt": "2026-08-13T22:31:41.104Z",
-      "soldAt": "2026-11-17T23:41:30.917Z",
-      "soldAnnouncedAt": "2026-11-17T23:41:38.430Z",
-      "posts": [
-        {
-          "target": "facebook",
-          "id": "",
-          "url": "",
-          "at": "2026-08-13T23:09:55.360Z",
-          "manual": true
-        },
-        {
-          "target": "facebook",
-          "id": "101868772570376_1134200616025459",
-          "url": "https://www.facebook.com/101868772570376_1134200616025459",
-          "at": "2026-08-14T04:03:00.722Z"
-        },
-        {
-          "target": "instagram",
-          "id": "18423953545199294",
-          "url": "https://www.instagram.com/p/DcAaOd5HIMy/",
-          "at": "2026-08-14T04:03:00.723Z"
         }
       ]
     },
