@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T22:57:12.869Z",
+  "updatedAt": "2026-12-04T23:05:39.316Z",
   "vehicles": [
     {
       "id": "2016-ford-edge-mo6by",
@@ -61,7 +61,7 @@
         "images/vehicles/2016-ford-edge-mo6by/mx9l1t9x-12.jpg",
         "images/vehicles/2016-ford-edge-mo6by/mx9l1tzi-13.jpg"
       ],
-      "status": "draft",
+      "status": "available",
       "opc": {
         "classOverride": "",
         "priorUse": "personal",
@@ -73,7 +73,8 @@
         "remarks": ""
       },
       "createdAt": "2026-12-04T22:53:06.790Z",
-      "updatedAt": "2026-12-04T22:57:11.999Z",
+      "updatedAt": "2026-12-04T23:05:38.554Z",
+      "publishedAt": "2026-12-04T23:05:38.554Z",
       "posts": []
     },
     {
