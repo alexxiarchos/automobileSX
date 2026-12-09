@@ -15,7 +15,8 @@ const ROUTES = {
     g4: "/guides/registering-a-used-car-in-quebec",
     g5: "/guides/used-car-budget-quebec",
     g6: "/guides/used-car-inspection-dorval",
-    g7: "/guides/buying-a-used-car-in-winter-quebec"
+    g7: "/guides/buying-a-used-car-in-winter-quebec",
+    g8: "/guides/used-car-carfax-accident-claim"
   },
   fr: {
     home: "/fr", inventory: "/fr/inventaire", vehicle: "/fr/vehicules", financing: "/fr/financement",
@@ -27,7 +28,8 @@ const ROUTES = {
     g4: "/fr/guides/immatriculer-une-voiture-usagee-quebec",
     g5: "/fr/guides/budget-auto-usagee-quebec",
     g6: "/fr/guides/inspection-auto-usagee-dorval",
-    g7: "/fr/guides/acheter-auto-usagee-hiver-quebec"
+    g7: "/fr/guides/acheter-auto-usagee-hiver-quebec",
+    g8: "/fr/guides/auto-usagee-reclamation-carfax"
   }
 };
 
@@ -44,7 +46,8 @@ const FILES = {
     g4: "guides/registering-a-used-car-in-quebec.html",
     g5: "guides/used-car-budget-quebec.html",
     g6: "guides/used-car-inspection-dorval.html",
-    g7: "guides/buying-a-used-car-in-winter-quebec.html"
+    g7: "guides/buying-a-used-car-in-winter-quebec.html",
+    g8: "guides/used-car-carfax-accident-claim.html"
   },
   fr: {
     home: "fr/index.html", inventory: "fr/inventaire.html", vehicle: "fr/vehicule.html",
@@ -57,7 +60,8 @@ const FILES = {
     g4: "fr/guides/immatriculer-une-voiture-usagee-quebec.html",
     g5: "fr/guides/budget-auto-usagee-quebec.html",
     g6: "fr/guides/inspection-auto-usagee-dorval.html",
-    g7: "fr/guides/acheter-auto-usagee-hiver-quebec.html"
+    g7: "fr/guides/acheter-auto-usagee-hiver-quebec.html",
+    g8: "fr/guides/auto-usagee-reclamation-carfax.html"
   }
 };
 

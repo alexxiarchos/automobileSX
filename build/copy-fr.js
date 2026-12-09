@@ -46,7 +46,8 @@ const guideCards = [
   { h: "Acheter une voiture usagée au Québec", p: "Taxes, garantie légale, étiquette obligatoire et vérifications avant de signer.", href: R.g1 },
   { h: "Financement avec mauvais crédit", p: "Comment comparer une offre complète et conserver vos droits au Québec.", href: R.g2 },
   { h: "Quelle est la valeur de ma reprise ?", p: "Comment le montant est établi et l'économie de taxes que plusieurs ignorent.", href: R.g3 },
-  { h: "Immatriculer une voiture usagée", p: "Les démarches à la SAAQ, les plaques et ce que le commerçant gère pour vous.", href: R.g4 }
+  { h: "Immatriculer une voiture usagée", p: "Les démarches à la SAAQ, les plaques et ce que le commerçant gère pour vous.", href: R.g4 },
+  { h: "Une auto usag\u00e9e avec une r\u00e9clamation au CARFAX", p: "Comparez deux VUS usag\u00e9s et voyez comment une r\u00e9clamation de 5 000 $ et des freins \u00e0 refaire entrent dans la d\u00e9cision.", href: R.g8 }
 ];
 
 module.exports = {
@@ -519,6 +520,27 @@ module.exports = {
       <h2>Préparez une sélection utile</h2>
       <p>Indiquez votre budget d'achat maximal, votre limite mensuelle, le type de carrosserie recherché et votre date d'achat prévue. Précisez si les taxes sont comprises dans votre budget. Vous éviterez ainsi de discuter d'un véhicule qui dépasse votre limite dès le départ.</p>
       <p><a class="text-link" href="${R.inventory}">Consultez l'inventaire Automobile SX</a>, puis <a class="text-link" href="${R.contact}">contactez-nous à Dorval</a> avec le modèle ou le numéro de stock souhaité. Consultez aussi notre <a class="text-link" href="${R.g1}">guide d'achat au Québec</a>, <a class="text-link" href="${R.g6}">préparez une inspection indépendante</a> ou lisez les <a class="text-link" href="${R.financing}">renseignements sur le financement</a>.</p>`
+  },
+
+  g8: {
+    breadcrumbLabel: "Une auto usag\u00e9e avec une r\u00e9clamation au CARFAX",
+    title: "Auto usag\u00e9e avec une r\u00e9clamation au CARFAX | Automobile SX",
+    description: "Comparez deux VUS usag\u00e9s et voyez comment une r\u00e9clamation de 5 000 $ et des freins \u00e0 refaire entrent dans la d\u00e9cision.",
+    h1: "Une r\u00e9clamation de 5 000 $ au CARFAX, est-ce que l'auto vaut quand m\u00eame le d\u00e9tour?",
+    sub: "Comparez deux VUS usag\u00e9s et voyez comment une r\u00e9clamation de 5 000 $ et des freins \u00e0 refaire entrent dans la d\u00e9cision.",
+    schemaType: "BlogPosting",
+    datePublished: "2026-12-09",
+    dateModified: "2026-12-09",
+    body: `
+      <p>Imaginez deux VUS usagés. Même modèle, même année, kilométrage semblable. L'un coûte 15 000 $ et son CARFAX n'indique aucun accident. L'autre coûte 13 500 $ et a une réclamation de 5 000 $ à son dossier. Moi, j'irais voir celui à 13 500 $. Si mon garage peut vérifier que les dommages étaient seulement esthétiques ou examiner une réparation plus importante et m'expliquer ce qu'il a constaté, l'écart de 1 500 $ mérite qu'on s'y attarde.</p>
+      <p>Chez Automobile SX à Dorval, Spiro prend le temps de vérifier chaque auto qu'il achète pour son inventaire. Quand il met une auto en vente, c'est qu'il a confiance en elle. Vous faites affaire directement avec lui. Si le CARFAX indique un impact à l'avant gauche et qu'il n'a pas l'ancienne facture du carrossier, il vous le dit franchement. Vous pouvez aussi faire examiner l'auto par le mécanicien de votre choix.</p>
+      <h2>Que dit la ligne à côté du montant?</h2>
+      <p>Disons que le rapport indique une estimation de 4 200 $ et une réclamation de 5 000 $ pour la même collision. Le premier montant correspond au coût prévu des réparations. Le second correspond à la réclamation d'assurance et peut tenir compte d'une somme que l'assureur a récupérée par la suite. Additionner les deux, ce serait compter le même accident deux fois. Les 5 000 $ ne se traduisent pas non plus par un rabais de 5 000 $ sur le prix affiché. <a href="https://support.carfax.ca/fr/support/solutions/articles/17000108046">L'explication de CARFAX Canada</a>.</p>
+      <p>Lisez la description à la date de l'accident. Si elle indique un impact à l'avant gauche, vous savez quel coin du véhicule signaler à votre mécanicien. S'il y a seulement une date et un montant, l'étendue des dommages reste inconnue. Je ferais aussi inspecter le VUS à 15 000 $. Une section vide signifie simplement que CARFAX n'avait reçu aucun dossier d'accident au moment de produire le rapport. <a href="https://www.carfax.ca/fr-ca/historique-vehicule/rapport-historique-vehicule/historique-accidents-dommages">Comprendre la section sur les accidents et les dommages</a>.</p>
+      <h2>À 13 500 $, est-ce encore une bonne affaire?</h2>
+      <p>Montrez l'entrée du rapport au garage de votre choix et apportez la facture de réparation si vous l'avez déjà. Si le rapport mentionne des dommages à la structure ou le déploiement d'un coussin gonflable, dites-le avant de prendre rendez-vous. Le garage pourra vous dire s'il est équipé pour vérifier cette réparation. Si son état reste incertain et que votre décision en dépend, je passerais à l'autre VUS. Au Québec, l'Office de la protection du consommateur recommande de faire un essai routier et de faire inspecter l'auto par un mécanicien de confiance. <a href="https://www.opc.gouv.qc.ca/consommateur/bien-service/vehicule/auto-achat/conseil/occasion-commercant/">Les conseils de l'Office</a>.</p>
+      <p>Disons que votre garage examine la partie réparée et confirme que le travail a été bien fait. Si les deux VUS sont dans un état comparable et qu'aucun n'a besoin de travaux dans l'immédiat, je prendrais celui à 13 500 $ et je garderais les 1 500 $. Maintenant, si les freins sont à refaire sur ce VUS pour 950 $ avant taxes et que ceux de l'autre sont en bon état, le premier revient à 14 450 $ avant taxes. Il reste moins cher, mais l'économie réelle est rendue à 550 $. À vous de voir si ça vaut le coup. Si vous pensez changer d'auto l'an prochain, gardez aussi en tête que l'accident au dossier pourrait peser sur l'offre de reprise. Ça compte quand l'écart est rendu à 550 $.</p>
+      <p>Vous magasinez chez Automobile SX à Dorval? Commencez par les <a href="https://www.automobilesx.ca/fr/inventaire">autos en inventaire</a>. Une fois votre choix fait, appelez Spiro au <a href="tel:+15148249117">514-824-9117</a> avec le numéro d'inventaire, le nom du garage et l'heure souhaitée. Confirmez que l'auto sera disponible pour l'inspection avant de réserver au garage. <a href="https://www.automobilesx.ca/fr/guides/inspection-auto-usagee-dorval">Comment organiser une inspection chez SX</a>.</p>`
   },
 
   g7: {

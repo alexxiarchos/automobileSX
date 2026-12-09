@@ -57,7 +57,8 @@ const guideCards = [
   { h: "Buying a used car in Quebec", p: "Taxes, the legal warranty, the dealer label and what to check before you sign.", href: R.g1 },
   { h: "Car financing with bad credit", p: "How to compare a complete financing offer and the rights you keep in Quebec.", href: R.g2 },
   { h: "What is my trade-in worth?", p: "How trade values are set, and the tax saving most buyers miss.", href: R.g3 },
-  { h: "Registering a used car", p: "SAAQ paperwork, plates, and what the dealer handles for you.", href: R.g4 }
+  { h: "Registering a used car", p: "SAAQ paperwork, plates, and what the dealer handles for you.", href: R.g4 },
+  { h: "Buying a used car with a CARFAX claim", p: "Compare two used SUVs, read a $5,000 claim and see how repairs change a $1,500 price difference.", href: R.g8 }
 ];
 
 module.exports = {
@@ -534,6 +535,27 @@ module.exports = {
       <h2>Make your shortlist useful</h2>
       <p>Send your maximum purchase budget, intended monthly limit, preferred body style and planned purchase date. State whether your budget includes taxes. This prevents a conversation about a vehicle that was never within your limit.</p>
       <p><a class="text-link" href="${R.inventory}">Browse Automobile SX inventory</a>, then <a class="text-link" href="${R.contact}">contact us in Dorval</a> with the vehicle or stock number you want to discuss. For the broader process, read <a class="text-link" href="${R.g1}">buying a used car in Quebec</a>, <a class="text-link" href="${R.g6}">plan an independent inspection</a> or review <a class="text-link" href="${R.financing}">our financing information</a>.</p>`
+  },
+
+  g8: {
+    breadcrumbLabel: "Buying a used car with a CARFAX claim",
+    title: "Buying a Used Car With a CARFAX Claim | Automobile SX",
+    description: "Compare two used SUVs, read a $5,000 claim and see how repairs change a $1,500 price difference.",
+    h1: "A $5,000 claim on a used car's CARFAX. Is it still worth a look?",
+    sub: "Compare two used SUVs, read a $5,000 claim and see how repairs change a $1,500 price difference.",
+    schemaType: "BlogPosting",
+    datePublished: "2026-12-09",
+    dateModified: "2026-12-09",
+    body: `
+      <p>Say you're comparing two used SUVs. Same model, same year, similar kilometres. One is $15,000 with no accident reported. The other is $13,500 with a $5,000 claim. I'd take a closer look at the $13,500 one. If a shop I trust can verify the damage was limited to cosmetic work, or check a more involved repair and explain what it found, that $1,500 price difference is worth a look.</p>
+      <p>At Automobile SX in Dorval, Spiro vets every car he buys for the lot. By the time you see the keys, he's already decided it's a car he feels confident selling. You deal with him directly, so he can walk you through what he knows about that particular car. If the CARFAX says the impact was on the left front and the old body shop invoice is missing, he'll tell you exactly that. You're welcome to have your own mechanic take a look.</p>
+      <h2>Read the line beside the dollar amount</h2>
+      <p>Suppose the report lists a $4,200 repair estimate and a $5,000 insurance claim for the same collision. The first figure is what the work was expected to cost. The second is the insurer's claim amount, which can reflect money it later recovered. Adding the two would count the same incident twice. That $5,000 also doesn't tell you what to take off the asking price. <a href="https://support.carfax.ca/en/support/solutions/articles/17000108046">CARFAX Canada's explanation of estimates and claims</a>.</p>
+      <p>Read the description for the date of the collision. If it says "left front," you know which part of the SUV to flag for your mechanic. If the entry gives only a date and amount, the extent of the damage is still unknown. The $15,000 SUV deserves an inspection too. A blank accident section means CARFAX had no accident record when it issued the report. <a href="https://www.carfax.ca/vehicle-history/vehicle-history-report/accident-damage-history">How to read the accident and damage section</a>.</p>
+      <h2>What would make the $13,500 SUV a good buy?</h2>
+      <p>Bring the entry to an independent shop, along with any repair invoice already on hand. If the report mentions structural damage or an airbag deployment, tell the shop before booking so it can say whether it can assess that specific repair. If nobody can establish the condition of a repair you're counting on, I'd pass on that SUV. An independent inspection and a test drive are part of buying a used car in Quebec. <a href="https://www.opc.gouv.qc.ca/en/consumer/good-service/vehicle/car-purchase/advice/used-dealer/inspection-test-drive/">Quebec's consumer guidance</a>.</p>
+      <p>Say your shop checks the repaired area and finds the work was done properly. If both SUVs are otherwise in similar condition and neither needs work right away, I'd buy the $13,500 one and keep the $1,500. Now suppose that same SUV needs $950 in brakes before tax and the other one doesn't. That brings it to $14,450 before tax. It's still cheaper, but now you're deciding whether the $550 you save is worth it to you. If you plan to trade it in next year, I'd also weigh that $550 against what the accident on its record might mean for your trade-in offer.</p>
+      <p>Shopping at Automobile SX in Dorval? Start with the <a href="https://www.automobilesx.ca/inventory">current listings</a>. Once you've picked a car to inspect, call Spiro at <a href="tel:+15148249117">514-824-9117</a> with the stock number, your garage and a proposed time. Confirm availability and access before booking the garage. <a href="https://www.automobilesx.ca/guides/used-car-inspection-dorval">How inspections work at SX</a>.</p>`
   },
 
   g7: {

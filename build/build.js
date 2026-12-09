@@ -135,7 +135,7 @@ function articleSchema(T, key, lang) {
 }
 
 function guidesBody(T) {
-  const order = new Map(["g1", "g5", "g3", "g2", "g6", "g4", "g7"].map((key, index) => [T.R[key], index]));
+  const order = new Map(["g8", "g1", "g5", "g3", "g2", "g6", "g4", "g7"].map((key, index) => [T.R[key], index]));
   const cards = [...T.guides.cards].sort((a, b) =>
     (order.get(a.href) ?? order.size) - (order.get(b.href) ?? order.size)
   );
@@ -273,7 +273,7 @@ async function build() {
       }
     ];
 
-    ["g1", "g2", "g3", "g4", "g5", "g6", "g7"].forEach(g => {
+    ["g1", "g2", "g3", "g4", "g5", "g6", "g7", "g8"].forEach(g => {
       pages.push({
         route: g, title: T[g].title, description: T[g].description,
         ...prosePage(T, g),
