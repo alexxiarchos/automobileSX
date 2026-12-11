@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T15:38:41.552Z",
+  "updatedAt": "2026-12-11T16:22:29.552Z",
   "vehicles": [
     {
       "id": "2016-ford-edge-mo6by",
@@ -75,7 +75,20 @@
       "createdAt": "2026-12-04T22:53:06.790Z",
       "updatedAt": "2026-12-04T23:05:38.554Z",
       "publishedAt": "2026-12-04T23:05:38.554Z",
-      "posts": []
+      "posts": [
+        {
+          "target": "facebook",
+          "id": "101868772570376_1249243241187862",
+          "url": "https://www.facebook.com/101868772570376_1249243241187862",
+          "at": "2026-12-11T16:22:28.745Z"
+        },
+        {
+          "target": "instagram",
+          "id": "18104447936654319",
+          "url": "https://www.instagram.com/p/Dg0JcMEjLHX/",
+          "at": "2026-12-11T16:22:28.745Z"
+        }
+      ]
     },
     {
       "id": "2012-kia-rondo-bxarf",
