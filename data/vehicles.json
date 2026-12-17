@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T21:25:06.170Z",
+  "updatedAt": "2026-12-17T21:25:19.518Z",
   "vehicles": [
     {
       "id": "2016-ford-edge-mo6by",
@@ -320,6 +320,7 @@
       "updatedAt": "2026-12-17T21:25:05.291Z",
       "publishedAt": "2026-10-29T20:19:27.857Z",
       "soldAt": "2026-12-17T21:25:05.291Z",
+      "soldAnnouncedAt": "2026-12-17T21:25:19.276Z",
       "posts": [
         {
           "target": "facebook",
